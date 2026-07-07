@@ -1,0 +1,37 @@
+# Python bytecode & cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Large Model Serializations (Ignore all serialized models)
+*.joblib
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Datasets & Data Folder (Ignore all raw datasets)
+data/
+
+# LaTeX source files, auxiliary files & PDFs
+*.tex
+*.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Generated figures & charts
+*.png
