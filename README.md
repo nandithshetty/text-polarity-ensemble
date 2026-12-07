@@ -9,7 +9,7 @@ This repository implements a lightweight ensemble-based framework for binary tex
 * **Linguistic Preprocessing & Normalization**: Tokenization, HTML/URL stripping, stopword removal, lemmatization, and Porter stemming.
 * **TF–IDF Feature Space**: Unigram and bigram feature extraction limited to $6,000$ dimensions with sublinear term-frequency scaling.
 * **Structurally Diverse Estimators**: Baseline evaluation of Multinomial Naive Bayes (MNB) and Logistic Regression (LR).
-* **Hybrid Voting Ensembles**: calulates and compares predictions under both **Soft** and **Hard** voting configurations.
+* **Hybrid Voting Ensembles**: Calculates and compares predictions under both **Soft** and **Hard** voting configurations.
 * **Cross-Domain Evaluation**: Independent testing on three benchmark datasets spanning news articles, informal forums, and movie reviews.
 * **Interactive Prediction Console**: Real-time CLI to test custom text inputs.
 
@@ -60,8 +60,11 @@ This repository implements a lightweight ensemble-based framework for binary tex
 │   ├── bbc_full.csv           # Raw BBC News dataset (2,225 documents)
 │   └── bbc_news.csv           # Preprocessed BBC News dataset
 ├── run_experiments.py         # Main script to run binary polarity experiments & generate figures
+├── run_advanced_benchmarks.py # Script for multi-dataset CV benchmarks and ablation studies
+├── generate_figures.py        # Script to generate 5-fold CV plots and confusion matrix heatmap
 ├── train.py                   # Script to train and serialize the multi-class ensemble model
 ├── predict.py                 # Interactive command-line prediction console
+├── requirements.txt           # Python package dependencies
 ├── .gitignore                 # Exclusion configuration for Git
 └── README.md                  # Project documentation (this file)
 ```
@@ -73,7 +76,7 @@ This repository implements a lightweight ensemble-based framework for binary tex
 ### 1. Installation
 Install the necessary Python libraries:
 ```bash
-pip install pandas scikit-learn joblib matplotlib seaborn scipy nltk
+pip install -r requirements.txt
 ```
 
 ### 2. Recreate Binary Polarity Experiments & Figures
