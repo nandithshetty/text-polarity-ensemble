@@ -26,7 +26,7 @@ plt.rcParams.update({
 })
 
 # Load dataset
-df = pd.read_csv("d:/Project/ML/data/bbc_news.csv")
+df = pd.read_csv("data/bbc_news.csv")
 
 # Clean text
 def clean_text(text):
@@ -122,7 +122,7 @@ ax.set_xticklabels(labels, rotation=15, ha='right')
 ax.set_ylim(0.90, 1.00)  # Zoom in to see differences clearly
 ax.legend(frameon=True, facecolor='white', edgecolor='none')
 plt.tight_layout()
-plt.savefig("d:/Project/ML/model_comparison.png", dpi=300)
+plt.savefig("model_comparison.png", dpi=300)
 plt.close()
 print("Saved model_comparison.png")
 
@@ -138,7 +138,7 @@ plt.title('Aggregated Confusion Matrix (Stratified 5-Fold CV) - Ensemble Model')
 plt.ylabel('True Category')
 plt.xlabel('Predicted Category')
 plt.tight_layout()
-plt.savefig("d:/Project/ML/confusion_matrix.png", dpi=300)
+plt.savefig("confusion_matrix.png", dpi=300)
 plt.close()
 print("Saved confusion_matrix.png")
 
