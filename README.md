@@ -101,4 +101,8 @@ To use the interactive prediction console for classifying custom news text:
    ```bash
    python predict.py
    ```
+   Or classify a single text directly via `--text`:
+   ```bash
+   python predict.py --text "Your news article text here"
+   ```
 3. Type or paste your article and press **Enter** to classify. Type `exit` to quit.
